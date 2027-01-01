@@ -9,6 +9,7 @@
 | Έργο | Τι είναι |
 | --- | --- |
 | [**KasPar Beacon**](https://kaspar-labs.github.io/kaspar-beacon/) | Δωρεάν εφαρμογή Android που βρίσκει beacons MikroTik, iBeacon και Eddystone και δείχνει σήμα, μπαταρία και θερμοκρασία. Σε δοκιμή. |
+| [**Station Suite**](https://kaspar-labs.github.io/station-suite/) | Εργαλεία για υδρομετρικούς και μετεωρολογικούς σταθμούς μέσα στο ThingsBoard. Ο [ελεγκτής CSV](https://kaspar-labs.github.io/station-suite/check.html) δουλεύει και μόνος του, στον browser. |
 | [**KasPar-IoT Hub**](https://github.com/kasnakis/kaspar-iot-hub) | Οδηγοί, firmware και εργαλεία δοκιμών για την πλατφόρμα τηλεμετρίας KasPar-IoT. |
 
 ## Πώς δουλεύουμε
@@ -26,6 +27,7 @@ We are **Alexios Kasnakis** and **Themis Parintas**. We have more than 70 years 
 | Project | What it is |
 | --- | --- |
 | [**KasPar Beacon**](https://kaspar-labs.github.io/kaspar-beacon/#en) | A free Android app that finds MikroTik, iBeacon and Eddystone beacons and shows signal, battery and temperature. In testing. |
+| [**Station Suite**](https://kaspar-labs.github.io/station-suite/en.html) | Tools for hydrometric and weather stations inside ThingsBoard. The [CSV checker](https://kaspar-labs.github.io/station-suite/check.html?lang=en) also works on its own, in the browser. |
 | [**KasPar-IoT Hub**](https://github.com/kasnakis/kaspar-iot-hub) | Guides, firmware and test tools for the KasPar-IoT telemetry platform. |
 
 - **Simple tools** for problems that we have met ourselves.
