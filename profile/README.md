@@ -4,23 +4,47 @@
 
 Είμαστε ο **Αλέξης Κασνάκης** και ο **Θέμης Παρίντας**, με μακρόχρονη εμπειρία στον τομέα της ενέργειας. Φτιάχνουμε εργαλεία για όσους δουλεύουν στο πεδίο: αισθητήρες, τηλεμετρία και εφαρμογές κινητού.
 
-## Δοκίμασε κάτι τώρα
+## KasPar-IoT Hub
 
-<img align="right" width="400" src="https://raw.githubusercontent.com/kaspar-labs/.github/main/profile/images/browser-tools.webp" alt="Διαγράμματα από τον ελεγκτή CSV και τον υπολογιστή παροχής">
+<img width="640" src="https://raw.githubusercontent.com/kaspar-labs/.github/main/profile/images/iot-hub.webp" alt="Η διαδρομή μιας μέτρησης στο KasPar-IoT">
 
-Δύο δωρεάν εργαλεία που ανοίγουν στον browser. Τα αρχεία σου δεν φεύγουν από τον υπολογιστή σου.
+Οδηγοί, firmware και εργαλεία δοκιμών για την πλατφόρμα τηλεμετρίας KasPar-IoT.
 
-**[Ελεγκτής CSV](https://kaspar-labs.github.io/station-suite/check.html)**<br>
-Βρίσκει κενά, διπλές ώρες και κολλημένες τιμές σε αρχεία από dataloggers.
+- Firmware για ESP32 και MKR WAN 1310
+- Προσομοιωτής datalogger
+- Οδηγοί για MQTT, LoRaWAN και ThingsBoard
 
-**[Παροχή από στάθμη](https://kaspar-labs.github.io/station-suite/flow.html)**<br>
-Υπολογίζει παροχές και όγκο νερού από στάθμες και καμπύλη.
+[Σελίδα](https://kaspar-labs.github.io/kaspar-iot-hub/) · [Repository](https://github.com/kaspar-labs/kaspar-iot-hub)
 
-<br clear="all">
+## Station Suite
+
+<img width="640" src="https://raw.githubusercontent.com/kaspar-labs/.github/main/profile/images/station-suite.webp" alt="Ιστορικό στάθμης και παροχής στο Station Portal">
+
+Εργαλεία για υδρομετρικούς και μετεωρολογικούς σταθμούς μέσα στο ThingsBoard.
+
+- Προβολή και ανάλυση μετρήσεων
+- Έλεγχος ποιότητας δεδομένων
+- Εισαγωγή ιστορικών από CSV
+
+[Σελίδα με εικόνες](https://kaspar-labs.github.io/station-suite/) · [Repository](https://github.com/kaspar-labs/station-suite)
+
+## KasPar Zones
+
+<img width="640" src="https://raw.githubusercontent.com/kaspar-labs/.github/main/profile/images/zones.webp" alt="Οθόνες του KasPar Zones σε κινητό και υπολογιστή">
+
+Προειδοποίηση στο κινητό όταν ο εργαζόμενος μπαίνει σε επικίνδυνη ζώνη, με beacons Bluetooth.
+
+- «Είσαι καλά;» όταν περάσει το όριο παραμονής
+- SOS προς τον υπεύθυνο, που παρακολουθεί από τον browser
+- Λειτουργεί με κλειστή οθόνη και προειδοποιεί χωρίς internet
+
+Σε ανάπτυξη. Δεν αντικαθιστά τα μέτρα ασφαλείας.
+
+[Σελίδα με εικόνες](https://kaspar-labs.github.io/kaspar-zones/) · [Repository](https://github.com/kaspar-labs/kaspar-zones)
 
 ## KasPar Beacon
 
-<img align="right" width="400" src="https://raw.githubusercontent.com/kaspar-labs/.github/main/profile/images/beacon.webp" alt="Οθόνες της εφαρμογής KasPar Beacon">
+<img width="640" src="https://raw.githubusercontent.com/kaspar-labs/.github/main/profile/images/beacon.webp" alt="Οθόνες της εφαρμογής KasPar Beacon">
 
 Δωρεάν εφαρμογή Android για όσους εγκαθιστούν και ελέγχουν beacons MikroTik, iBeacon και Eddystone.
 
@@ -32,35 +56,17 @@
 
 [Σελίδα](https://kaspar-labs.github.io/kaspar-beacon/) · [Repository](https://github.com/kaspar-labs/kaspar-beacon)
 
-<br clear="all">
+## Δοκίμασε κάτι τώρα
 
-## Station Suite
+<img width="640" src="https://raw.githubusercontent.com/kaspar-labs/.github/main/profile/images/browser-tools.webp" alt="Διαγράμματα από τον ελεγκτή CSV και τον υπολογιστή παροχής">
 
-<img align="right" width="400" src="https://raw.githubusercontent.com/kaspar-labs/.github/main/profile/images/station-suite.webp" alt="Ιστορικό στάθμης και παροχής στο Station Portal">
+Δύο δωρεάν εργαλεία που ανοίγουν στον browser. Τα αρχεία σου δεν φεύγουν από τον υπολογιστή σου.
 
-Εργαλεία για υδρομετρικούς και μετεωρολογικούς σταθμούς μέσα στο ThingsBoard.
+**[Ελεγκτής CSV](https://kaspar-labs.github.io/station-suite/check.html)**<br>
+Βρίσκει κενά, διπλές ώρες και κολλημένες τιμές σε αρχεία από dataloggers.
 
-- Προβολή και ανάλυση μετρήσεων
-- Έλεγχος ποιότητας δεδομένων
-- Εισαγωγή ιστορικών από CSV
-
-[Σελίδα με εικόνες](https://kaspar-labs.github.io/station-suite/) · [Repository](https://github.com/kaspar-labs/station-suite)
-
-<br clear="all">
-
-## KasPar-IoT Hub
-
-<img align="right" width="400" src="https://raw.githubusercontent.com/kaspar-labs/.github/main/profile/images/iot-hub.webp" alt="Η διαδρομή μιας μέτρησης στο KasPar-IoT">
-
-Οδηγοί, firmware και εργαλεία δοκιμών για την πλατφόρμα τηλεμετρίας KasPar-IoT.
-
-- Firmware για ESP32 και MKR WAN 1310
-- Προσομοιωτής datalogger
-- Οδηγοί για MQTT, LoRaWAN και ThingsBoard
-
-[Σελίδα](https://kaspar-labs.github.io/kaspar-iot-hub/) · [Repository](https://github.com/kaspar-labs/kaspar-iot-hub)
-
-<br clear="all">
+**[Παροχή από στάθμη](https://kaspar-labs.github.io/station-suite/flow.html)**<br>
+Υπολογίζει παροχές και όγκο νερού από στάθμες και καμπύλη.
 
 ## Πώς δουλεύουμε
 
@@ -76,11 +82,12 @@ We are **Alexios Kasnakis** and **Themis Parintas**, with long experience in the
 
 | Project | What it is |
 | --- | --- |
+| [**KasPar-IoT Hub**](https://kaspar-labs.github.io/kaspar-iot-hub/) | Guides, firmware and test tools for the KasPar-IoT telemetry platform. |
+| [**Station Suite**](https://kaspar-labs.github.io/station-suite/en.html) | Tools for hydrometric and weather stations inside ThingsBoard. |
+| [**KasPar Zones**](https://kaspar-labs.github.io/kaspar-zones/en.html) | Phone warnings in dangerous zones, with Bluetooth beacons, a welfare check and SOS. In development. |
+| [**KasPar Beacon**](https://kaspar-labs.github.io/kaspar-beacon/#en) | A free Android app that finds MikroTik, iBeacon and Eddystone beacons and shows signal, battery and temperature. In testing. |
 | [**CSV checker**](https://kaspar-labs.github.io/station-suite/check.html?lang=en) | Finds gaps, repeated times and stuck values in datalogger files. Free, in the browser. |
 | [**Flow from water level**](https://kaspar-labs.github.io/station-suite/flow.html?lang=en) | Calculates flows and water volume from levels and a rating curve. Free, in the browser. |
-| [**KasPar Beacon**](https://kaspar-labs.github.io/kaspar-beacon/#en) | A free Android app that finds MikroTik, iBeacon and Eddystone beacons and shows signal, battery and temperature. In testing. |
-| [**Station Suite**](https://kaspar-labs.github.io/station-suite/en.html) | Tools for hydrometric and weather stations inside ThingsBoard. |
-| [**KasPar-IoT Hub**](https://kaspar-labs.github.io/kaspar-iot-hub/) | Guides, firmware and test tools for the KasPar-IoT telemetry platform. |
 
 - **Simple tools** for problems that we have met ourselves.
 - **Data belongs to whoever produces it.** We ask only for what a tool needs to work.
