@@ -24,11 +24,14 @@
 
 <img width="640" src="https://raw.githubusercontent.com/kaspar-labs/.github/main/profile/images/station-suite.webp" alt="Ιστορικό στάθμης και παροχής στο Station Portal">
 
-Εργαλεία για υδρομετρικούς και μετεωρολογικούς σταθμούς μέσα στο ThingsBoard.
+Εργαλεία για όσους διαχειρίζονται υδρομετρικούς και μετεωρολογικούς σταθμούς στο ThingsBoard. Ανοίγουν μέσα σε αυτό, χωρίς ξεχωριστό πρόγραμμα ή server.
 
-- Προβολή και ανάλυση μετρήσεων
-- Έλεγχος ποιότητας δεδομένων
-- Εισαγωγή ιστορικών από CSV
+- **Προβολή:** τρέχουσες τιμές, ιστορικό και χάρτης, με ημέρα που μπορεί να αρχίζει στις 08:15
+- **Έλεγχος:** κενά, τιμές εκτός ορίων και πληρότητα ανά ημέρα
+- **Οργάνωση:** στοιχεία σταθμών και κοινό λεξικό μετρήσεων
+- **Ιστορικά:** εισαγωγή παλιών μετρήσεων από CSV
+
+Για ThingsBoard PE, λειτουργεί και σε CE. Ο κώδικας δεν είναι δημόσιος.
 
 [Σελίδα με εικόνες](https://kaspar-labs.github.io/station-suite/) · [Repository](https://github.com/kaspar-labs/station-suite)
 
@@ -36,13 +39,14 @@
 
 <img width="640" src="https://raw.githubusercontent.com/kaspar-labs/.github/main/profile/images/zones.webp" alt="Οθόνες του KasPar Zones σε κινητό και υπολογιστή">
 
-Προειδοποίηση στο κινητό όταν ο εργαζόμενος μπαίνει σε επικίνδυνη ζώνη, με beacons Bluetooth.
+Προειδοποιεί τον εργαζόμενο στο κινητό του όταν μπαίνει σε επικίνδυνη ζώνη, και ενημερώνει τον υπεύθυνο αν δεν απαντήσει.
 
-- «Είσαι καλά;» όταν περάσει το όριο παραμονής
-- SOS προς τον υπεύθυνο, που παρακολουθεί από τον browser
-- Λειτουργεί με κλειστή οθόνη και προειδοποιεί χωρίς internet
+- **Ζώνες:** μικροί πομποί Bluetooth (beacons) στις εισόδους, και δικό της μήνυμα για κάθε ζώνη
+- **Προειδοποίηση:** σειρήνα και μήνυμα, με κλειστή οθόνη ή χωρίς internet
+- **Έλεγχος:** «Είσαι καλά;» όταν περάσει το όριο παραμονής, και κουμπί SOS
+- **Υπεύθυνος:** ζωντανή εικόνα και στατιστικά στον browser
 
-Σε ανάπτυξη. Δεν αντικαθιστά τα μέτρα ασφαλείας.
+Σε ανάπτυξη. Δεν αντικαθιστά τα μέτρα ασφαλείας. Ο κώδικας δεν είναι δημόσιος.
 
 [Σελίδα με εικόνες](https://kaspar-labs.github.io/kaspar-zones/) · [Repository](https://github.com/kaspar-labs/kaspar-zones)
 
@@ -50,21 +54,22 @@
 
 <img width="640" src="https://raw.githubusercontent.com/kaspar-labs/.github/main/profile/images/beacon.webp" alt="Οθόνες της εφαρμογής KasPar Beacon">
 
-Δωρεάν εφαρμογή Android για όσους εγκαθιστούν και ελέγχουν beacons MikroTik, iBeacon και Eddystone.
+Δωρεάν εφαρμογή Android για όσους εγκαθιστούν και ελέγχουν beacons. Δείχνει αν ένα beacon εκπέμπει, πόσο δυνατά και σε τι κατάσταση είναι.
 
-- Σήμα, μπαταρία και θερμοκρασία, ζωντανά
-- Ιστορικό και εξαγωγή CSV
-- Χωρίς λογαριασμό και διαφημίσεις
+- **Beacons:** MikroTik, iBeacon και Eddystone
+- **Ένδειξη:** σήμα και εκτίμηση απόστασης, και μπαταρία ή θερμοκρασία όταν τις στέλνει το beacon
+- **Ιστορικό:** δικά σου ονόματα και εξαγωγή σε CSV
+- **Ιδιωτικότητα:** χωρίς λογαριασμό, διαφημίσεις ή internet
 
 Σε δοκιμή, όχι ακόμα στο Google Play.
 
 [Σελίδα](https://kaspar-labs.github.io/kaspar-beacon/) · [Repository](https://github.com/kaspar-labs/kaspar-beacon)
 
-## Δοκίμασε κάτι τώρα
+## Δωρεάν εργαλεία στον browser
 
 <img width="640" src="https://raw.githubusercontent.com/kaspar-labs/.github/main/profile/images/browser-tools.webp" alt="Διαγράμματα από τον ελεγκτή CSV και τον υπολογιστή παροχής">
 
-Δύο δωρεάν εργαλεία που ανοίγουν στον browser. Τα αρχεία σου δεν φεύγουν από τον υπολογιστή σου.
+Ανοίγουν αμέσως, χωρίς εγκατάσταση. Τα αρχεία σου δεν φεύγουν από τον υπολογιστή σου.
 
 **[Ελεγκτής CSV](https://kaspar-labs.github.io/station-suite/check.html)**<br>
 Βρίσκει κενά, διπλές ώρες και κολλημένες τιμές σε αρχεία από dataloggers.
@@ -87,9 +92,9 @@ We are **Alexios Kasnakis** and **Themis Parintas**, with long experience in the
 | Project | What it is |
 | --- | --- |
 | [**KasPar-IoT**](https://kaspar-labs.github.io/kaspar-iot-hub/) | A telemetry platform that collects measurements from stations and sensors, checks their quality and turns them into maps, charts, alerts and reports. MQTT, HTTP, LoRaWAN, datalogger files and ThingsBoard. In the cloud or on your own server. |
-| [**Station Suite**](https://kaspar-labs.github.io/station-suite/en.html) | Tools for hydrometric and weather stations inside ThingsBoard. |
-| [**KasPar Zones**](https://kaspar-labs.github.io/kaspar-zones/en.html) | Phone warnings in dangerous zones, with Bluetooth beacons, a welfare check and SOS. In development. |
-| [**KasPar Beacon**](https://kaspar-labs.github.io/kaspar-beacon/#en) | A free Android app that finds MikroTik, iBeacon and Eddystone beacons and shows signal, battery and temperature. In testing. |
+| [**Station Suite**](https://kaspar-labs.github.io/station-suite/en.html) | Tools for people who manage hydrometric and weather stations in ThingsBoard: view, check, organize and import measurements. They open inside ThingsBoard, with no separate program or server. |
+| [**KasPar Zones**](https://kaspar-labs.github.io/kaspar-zones/en.html) | Warns workers on their phone when they enter a dangerous zone, and tells the supervisor if they do not answer. Bluetooth beacons, a welfare check and SOS. In development. |
+| [**KasPar Beacon**](https://kaspar-labs.github.io/kaspar-beacon/#en) | A free Android app for people who install and check beacons: MikroTik, iBeacon and Eddystone. Signal, estimated distance, history and CSV export, with no account, ads or internet. In testing. |
 | [**CSV checker**](https://kaspar-labs.github.io/station-suite/check.html?lang=en) | Finds gaps, repeated times and stuck values in datalogger files. Free, in the browser. |
 | [**Flow from water level**](https://kaspar-labs.github.io/station-suite/flow.html?lang=en) | Calculates flows and water volume from levels and a rating curve. Free, in the browser. |
 
