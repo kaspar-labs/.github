@@ -72,7 +72,7 @@
 
 ## English
 
-We are **Alexios Kasnakis** and **Themis Parintas**. We have more than 70 years between us in the energy sector, and we build tools for people who work in the field: sensors, telemetry and mobile apps.
+We are **Alexios Kasnakis** and **Themis Parintas**, with long experience in the energy sector. We build tools for people who work in the field: sensors, telemetry and mobile apps.
 
 | Project | What it is |
 | --- | --- |
